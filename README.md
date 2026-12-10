@@ -1,11 +1,11 @@
-# 📚 Docstóteles - IA SEMPRE ATUALIZADA (Web Scraping + RAG)
+# 📚 RAG-DOCS - IA SEMPRE ATUALIZADA (Web Scraping + RAG)
 
 Transforme qualquer documentação em um assistente de IA atualizado!  
 Crie um chat que responde sobre qualquer tecnologia, usando scraping inteligente e RAG, com ferramentas 100% gratuitas.
 
-## ✨ O que é o Docstóteles?
+## ✨ O que é o RAG-DOCS?
 
-O Docstóteles é uma aplicação que junta Web Scraping inteligente (Firecrawl) com RAG (LangChain + Groq) para criar um assistente de IA que conhece qualquer documentação da web.  
+O RAG-DOCS é uma aplicação que junta Web Scraping inteligente (Firecrawl) com RAG (LangChain + Groq) para criar um assistente de IA que conhece qualquer documentação da web.  
 Você cola o link de uma documentação (Django, React, Vue, etc.), o app baixa o conteúdo em Markdown, indexa os vetores com FAISS e cria um chat para perguntas e respostas atualizadas.
 
 ## 🚀 Tecnologias Usadas
