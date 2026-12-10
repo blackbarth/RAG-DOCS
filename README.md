@@ -19,9 +19,9 @@ Você cola o link de uma documentação (Django, React, Vue, etc.), o app baixa 
 
 ## 🛠️ Instalação
 
-1. **Entre na pasta do projeto (`Docstoteles/`):**
+1. **Entre na pasta do projeto (`RAG-DOCS/`):**
    ```bash
-   cd Docstoteles
+   cd RAG-DOCS
    ```
 
 2. **Crie e ative um ambiente virtual (recomendado):**
@@ -37,7 +37,7 @@ Você cola o link de uma documentação (Django, React, Vue, etc.), o app baixa 
    ```
 
 4. **Configure as chaves de API:**
-   - Crie um arquivo `.env` dentro de `Docstoteles/` e preencha com suas chaves:
+   - Crie um arquivo `.env` dentro de `RAG-DOCS/` e preencha com suas chaves:
      ```env
      GROQ_API_KEY=sua_chave_groq
      GROQ_MODEL=openai/gpt-oss-20b
@@ -53,7 +53,7 @@ Você cola o link de uma documentação (Django, React, Vue, etc.), o app baixa 
 
 ## 🏃‍♂️ Como rodar
 
-A partir da pasta `Docstoteles/`:
+A partir da pasta `RAG-DOCS/`:
 
 ```bash
 streamlit run app.py
@@ -62,7 +62,7 @@ streamlit run app.py
 Ou a partir da pasta raiz do workspace:
 
 ```bash
-streamlit run Docstoteles/app.py
+streamlit run RAG-DOCS/app.py
 ```
 
 Acesse o app no navegador pelo link exibido no terminal.
@@ -98,7 +98,7 @@ Acesse o app no navegador pelo link exibido no terminal.
 ## 📦 Estrutura do Projeto
 
 ```text
-Docstoteles/
+RAG-DOCS/
 ├── app.py
 ├── requirements.txt
 ├── README.md
